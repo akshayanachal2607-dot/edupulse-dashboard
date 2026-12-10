@@ -1,0 +1,7 @@
+student_id,name,attendance_pct,test1,test2,test3,test4
+S001,Aarthi K,92,78,82,85,88
+S002,Bavithra S,-5,70,74,72,78
+S003,Chitra M,95,90,150,92,94
+S004,Deepika R,81,65,,70,66
+S005,Eswari P,abc,60,62,58,61
+S001,Duplicate Student,80,60,60,60,60
